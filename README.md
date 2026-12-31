@@ -1,6 +1,6 @@
 # Spectro Denoise - Remove repetitive patterns from your images
 
-![alt text](https://github.com/Eberload/SpectroDenoise/blob/main/Screenshots/1.1.2.3.png)
+![alt text](https://github.com/Eberload/SpectroDenoise/blob/main/Screenshots/1.1.2.6.png)
 
 <p align="justify">
 Spectro Denoise is specialized image processing software. Use the Fast Fourier Transform (FFT) to remove repetitive patterns and unwanted artifacts from your images. It is ideal for photographers, designers, researchers, or anyone who needs to process images to improve their quality. It has multiple automation features and advanced manual controls, and supports colour and grayscale images. It's especially good at removing the halftone effect used in some printed images.
@@ -32,7 +32,7 @@ Left panel:
 - 🛑 Clear selection button, removes all masks made with the brush.
 - Buttons for ⚡ Process, 💾 Save.
 
-![alt text](https://github.com/Eberload/SpectroDenoise/blob/main/Screenshots/2.1.2.3.png)
+![alt text](https://github.com/Eberload/SpectroDenoise/blob/main/Screenshots/2.1.2.6.png)
 
 Center panel:
 - 🎆 Spectrogram: Shows the frequency representation of the image (FFT).
@@ -44,7 +44,7 @@ Menu bar:
 - Options: Customize theme: Light/Dark and change interface language:  Indonesian, German, English, Spanish, French, Italian, Swahili, Portuguese, Vietnamese, Turkish, Russian, Ukrainian, Urdu, Arabic, Hindi, Bengali, Thai, Korean, Japanese, Simplified Chinese, Dutch, Swedish, Norwegian, Danish, Finnish, Polish.
 - About: Link for donations, access to tutorial: (Using the brush and spectrogram), link to check the latest version, and information about the software.
 
-![alt text](https://github.com/Eberload/SpectroDenoise/blob/main/Screenshots/3.1.2.3.png)
+![alt text](https://github.com/Eberload/SpectroDenoise/blob/main/Screenshots/3.1.2.6.png)
     
 # IMPORTANT
 - It is only necessary to select the bright “stars” near the center of the spectrogram, not all of them. 
@@ -87,7 +87,7 @@ Menu bar:
 
 # Spectro Denoise: Eliminación de patrones repetitivos en imágenes
 
-![alt text](https://github.com/Eberload/SpectroDenoise/blob/main/Screenshots/6.1.2.3.png)
+![alt text](https://github.com/Eberload/SpectroDenoise/blob/main/Screenshots/6.1.2.6.png)
 
 <p align="justify">
 Spectro Denoise es un software especializado en procesamiento de imágenes. Utiliza la transformada rápida de Fourier (TRF) para borrar patrones repetitivos y artefactos no deseados en tus imágenes. Es ideal para fotógrafos, diseñadores, investigadores o cualquier persona que necesite procesar imágenes para mejorar su calidad. Incluye múltiples automatizaciones y controles manuales avanzados, soporta imágenes en color y en escala de grises. Es especialmente efectivo para eliminar el efecto de semitono que usan algunas imágenes impresas.
@@ -119,7 +119,7 @@ Panel izquierdo:
 - Botón 🛑 Limpiar selección, elimina todas máscaras hechas con el pincel.
 - Botones para⚡ Procesar, 💾 Guardar.
 
-![alt text](https://github.com/Eberload/SpectroDenoise/blob/main/Screenshots/7.1.2.3.png)
+![alt text](https://github.com/Eberload/SpectroDenoise/blob/main/Screenshots/7.1.2.6.png)
 
 Panel central:
 - 🎆 Espectrograma: Muestra la representación en frecuencia de la imagen (FFT).
@@ -131,7 +131,7 @@ Barra de Menú:
 - Opciones: Personalizar tema: Claro/Oscuro y cambiar idioma de la interfaz:  Indonesio, alemán, inglés, español, francés, italiano, suajili, portugués, vietnamita, turco, ruso, ucraniano, urdu, árabe, hindi, bengalí, tailandés, coreano, japonés, chino simplificado, neerlandés, sueco, noruego, danés, finlandés, polaco.
 - Acerca: Link para donaciones, acceso a tutorial: (Uso del pincel y el espectrograma), link para revisar la versión más reciente e información acerca del software.
 
-![alt text](https://github.com/Eberload/SpectroDenoise/blob/main/Screenshots/8.1.2.3.png)
+![alt text](https://github.com/Eberload/SpectroDenoise/blob/main/Screenshots/8.1.2.6.png)
 
 # IMPORTANTE
 - Solo es necesario seleccionar los “puntos” brillantes cerca del centro del espectrograma, no todos ellos. 
@@ -175,7 +175,7 @@ Barra de Menú:
 </div>
 
 
-![alt text](https://github.com/Eberload/SpectroDenoise/blob/main/Screenshots/9.1.2.2.png)
+![alt text](https://github.com/Eberload/SpectroDenoise/blob/main/Screenshots/9.1.2.6.png)
 
 <div align="center">
 <p><i>Spectro Denoise AppImage running on Linux.</i></p>
