@@ -85,6 +85,8 @@ BEOPEN PYTHON OPEN SOURCE LICENSE AGREEMENT VERSION 1
    bound by the terms and conditions of this License Agreement.
 
 -----------------------------------PYSIDE6-----------------------------------
+https://download.qt.io/official_releases/QtForPython/pyside6/
+-----------------------------------------------------------------------------
 
 GNU LESSER GENERAL PUBLIC LICENSE
 Version 3, 29 June 2007
@@ -347,7 +349,7 @@ If the Library as you received it specifies that a proxy can decide whether futu
    See the License for the specific language governing permissions and
    limitations under the License.
 
------------------------------------NumPy-----------------------------------
+-----------------------------------NUMPY-----------------------------------
 
 
 Copyright (c) 2005-2025, NumPy Developers.
@@ -380,4 +382,5 @@ DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
 THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
 
